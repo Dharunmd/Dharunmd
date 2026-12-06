@@ -12,3 +12,9 @@ I’m a B.Tech Artificial Intelligence & Data Science student at Vel Tech Univer
 - **[VelAgroConnect](https://github.com/Dharunmd/vel-agro-connect)** · React, TypeScript, Express. A full-stack prototype for connecting participants in an agricultural marketplace.
 
 **Tools I work with:** Python, Java, SQL, FastAPI, Spring Boot, React, and Git.
+
+
+## Project achievements
+
+- **DocuQuery:** Published an MIT-licensed document search app with [contributor tasks](https://github.com/Dharunmd/rag-document-chatbot/blob/main/docs/first-contributions.md). Its offline baseline ranked a relevant source first in 7 of 10 synthetic retrieval cases. This measures retrieval, not answer accuracy.
+- **Invoice Processing Automation Bot:** Tested an 18-invoice batch end to end. The workflow accepted 5 invoices and flagged 13 for review. [Project and test evidence](https://github.com/Dharunmd/InvoiceProcessingAutomationBot).
